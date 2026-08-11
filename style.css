@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
 
 body {
-    background-color: #f0f2f5;
+    background-color: #1c64cf;
     font-family: 'Inter', sans-serif;
     display: flex;
     justify-content: center;
@@ -42,11 +42,11 @@ textarea {
 
 textarea:focus {
     outline: none;
-    border-color: #4a90e2;
+    border-color: #e28e4a;
 }
 
 button {
-    background-color: #4a90e2;
+    background-color: #e2b74a;
     color: white;
     border: none;
     padding: 12px;
@@ -57,7 +57,7 @@ button {
 }
 
 button:hover {
-    background-color: #357abd;
+    background-color: #b8bd35;
 }
 
 #output {
@@ -67,5 +67,5 @@ button:hover {
     min-height: 50px;
     color: #555;
     font-weight: 500;
-    border-left: 4px solid #4a90e2;
+    border-left: 4px solid #e2b24a;
 }
